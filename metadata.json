@@ -1,0 +1,6 @@
+{
+  "name": "Plan Trip",
+  "description": "AI-powered travel planning web application that automatically generates personalized travel itineraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
